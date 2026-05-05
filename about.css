@@ -1,0 +1,153 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.top-bar{
+    width: 100%;
+    background-color: maroon;
+    top: 0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.top-bar .nav-image{ 
+    width: 40%;
+}
+.first-section{
+  /* background-color: orange; */
+  width: 100%;
+  display: flex;
+  gap:10px;
+}
+.About-page{
+  width:70%;
+  text-align: justify;
+  align-items: center;
+}
+.About-page h1{
+  text-align: center;
+}
+.About-page .para{
+  line-height: 25px;
+  padding: 10px 10px;
+}
+.sidebar {
+    width: 280px;
+    height: 400px;
+    background: #c4161c;       
+    color: white;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-item 
+{
+    border-bottom: 1px dotted rgba(255, 255, 255, 0.4);
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.menu-title {
+    display: block;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    position: relative;
+}
+
+.menu-item .menu-title::before {
+    content: "+";
+    margin-right: 10px;
+}
+
+.menu-item.open .menu-title::before {
+    content: "-";
+}
+
+
+.submenu {
+    display: none;
+    list-style: none;
+    padding-left: 30px;
+    margin-top: 10px;
+}
+
+.menu-item.open .submenu {
+    display: block;
+}
+
+.submenu li {
+    padding: 5px 0;
+    font-size: 13px;
+    border-bottom: 1px dotted rgba(255,255,255,0.3);
+    
+}
+
+.About{
+  float: right;
+}
+
+#Footer {
+  background-color: #0b1320;
+  color: white;
+  padding-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+#FooterDiv {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#FooterDiv h2 i {
+  font-size: 28px;
+color: aliceblue;  margin-bottom: 10px;
+}
+
+#FooterDiv h6 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+#FooterDiv p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#FooterDiv a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+
+.address, .contact, .location {
+  width: 300px;
+}
+
+.location iframe {
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+}
+
+#FooterBar {
+  background-color: #800000;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+

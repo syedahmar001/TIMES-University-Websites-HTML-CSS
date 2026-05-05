@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #8b0000;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo span {
+  font-size: 12px;
+}
+
+.nav-icons span {
+  margin-left: 15px;
+  background: white;
+  color: #8b0000;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===== PAGE LAYOUT ===== */
+.page {
+  display: flex;
+  padding: 40px;
+  gap: 40px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  background: #d61f34;
+  width: 260px;
+  padding: 20px 0;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  color: white;
+  padding: 15px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  flex: 1;
+}
+
+.content h1 {
+  color: #153e90;
+  margin-bottom: 15px;
+}
+
+.content p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* ===== IMAGE BOX ===== */
+.image-box {
+  background: #f2f2f2;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.image-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== SIDE BUTTONS ===== */
+.side-buttons {
+  position: fixed;
+  right: 10px;
+  top: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.side-buttons .btn {
+  background: #e53935;
+  color: white;
+  padding: 14px 8px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,405 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+     background-color: #800000;
+    height: 90px;
+    margin: 0% auto;
+}
+
+#logo{
+    margin-top: 10px;
+    margin-left: 30px;
+    margin-bottom: 10px;
+
+}
+video{
+    display: block;
+    width: 100%;
+    height: auto;
+  margin-top: 150%;
+}
+#About p{
+    font-size: 20px;
+    line-height: 26px;
+    margin-left: 5%;
+    margin-right: 5%;
+    
+}
+#About h2{
+    margin-left: 5%;
+    font: bold;
+}
+.btn{
+ background-color: white;
+ border-radius: 50px;
+ color: black;
+ padding: 16px 32px;
+ text-align: center;
+ text-decoration: none;
+ display: inline-block;
+ font-size: 16px;
+ margin: 30px;
+ transition-duration: 0.4sec;
+ cursor: pointer;
+}
+.btn:hover {
+  background-color: blue;
+  color: white;
+}
+.card-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+
+}
+
+.card {
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.card .role {
+    color: #c62828;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+
+#Mission{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.mission-box,
+.vision-box {
+  background-color: maroon;
+  color: #fff;
+  padding: 10px;
+  border-radius: 20px;
+  width: 500px;
+}
+
+.mission-box h2,
+.vision-box h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.mission-box p,
+.vision-box p {
+  font-size: large;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background-color: #0b1320;
+}
+
+.course-card {
+  background-color: #162037;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.course-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.course-card h3 {
+  color: white;
+  font-size: 16px;
+  padding: 15px;
+  background-color: #0b1320;
+  letter-spacing: 1px;
+}
+
+
+.portals {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.portal-box {
+  width: 180px;
+  height: 180px;
+  color: white;
+  text-align: center;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portal-box img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+  filter: brightness(0) invert(1);
+}
+
+.portal-box h3 {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.portal-box.red {
+  background-color: #7a0000;
+}
+
+.portal-box.blue {
+  background-color: #0b1320;
+}
+
+#Footer {
+  background-color: #0b1320;
+  color: white;
+  padding-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+#FooterDiv {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#FooterDiv h2 i {
+  font-size: 28px;
+color: #162037;  margin-bottom: 10px;
+}
+
+#FooterDiv h6 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+#FooterDiv p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#FooterDiv a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+
+.address, .contact, .location {
+  width: 300px;
+}
+
+.location iframe {
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+}
+
+#FooterBar {
+  background-color: #800000;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+nav{
+background-color: maroon;
+overflow: hidden;
+}
+nav a {
+text-decoration: none;
+padding: 20px;
+text-align: center;
+float: left;
+color: whitesmoke;
+}
+.portals img{
+width: 100%;
+max-width: 180px;
+margin: 0px auto 0px auto;
+}
+
+.quick-facts {
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+    background: #700000; 
+}
+
+.quick-facts h2 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.quick-facts .sub-text {
+    max-width: 850px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.slider-container {
+    margin-top: 40px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.facts-card {
+    width: 220px;
+    height: 300px;
+    background: white;
+    color: #900000;
+    border-radius: 5px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 20px;
+    transition: .5s;
+    opacity: 0.3;
+    transform: scale(0.9);
+}
+
+.facts-card.active {
+    opacity: 1 !important;
+    transform: scale(1);
+}
+
+.facts-card h1 {
+    font-size: 60px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.facts-card p {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.arrow {
+    font-size: 35px;
+    cursor: pointer;
+    padding: 10px;
+   user-select: none;
+    color: white;
+}
+
+.arrow:hover {
+    color: #ffcccc;
+}
+.head{
+  position: fixed;
+  width: 100%;
+}
+.tvideo{
+  margin-top: 10%;
+}
+#pimg{
+  border-width: initial;
+  border-style: none;
+border-color: initial;
+}
+
+.top-bar{
+    width: 100%;
+    background-color: maroon;
+    position: fixed;
+    top: 0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.top-bar .nav-image{
+    width: 40%;
+    
+}
+.top-bar ul{
+    
+    list-style-type:none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 100px;
+    gap: 10px;
+}
+.top-bar ul li{
+    color: #ffcccc;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 60px;
+    padding: 5px;
+    cursor: pointer;
+}
+ul li .fa-house{
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    
+}
+ul li .fa-solid{
+font-size: 18px;
+font-weight: bold;
+color: #ffffff;
+cursor: pointer;
+
+}
